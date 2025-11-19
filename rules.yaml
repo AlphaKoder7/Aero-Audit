@@ -1,0 +1,10 @@
+required_columns:
+  - Timestamp
+  - WindSpeed
+  - RotorSpeed
+  - PowerOutput
+  - Unicorns
+
+thresholds:
+  min_rows: 10
+

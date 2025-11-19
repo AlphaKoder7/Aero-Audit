@@ -1,0 +1,32 @@
+[
+  {
+    "filename":"turbine_invalid_missing_power.csv",
+    "status":"FAIL",
+    "average_power":null,
+    "errors":"Missing columns: PowerOutput"
+  },
+  {
+    "filename":"turbine_valid_1.csv",
+    "status":"PASS",
+    "average_power":2437.5639166667,
+    "errors":""
+  },
+  {
+    "filename":"turbine_valid_2.csv",
+    "status":"PASS",
+    "average_power":2376.817,
+    "errors":""
+  },
+  {
+    "filename":"turbine_valid_3.csv",
+    "status":"PASS",
+    "average_power":2410.0379166667,
+    "errors":""
+  },
+  {
+    "filename":"turbine_valid_4.csv",
+    "status":"PASS",
+    "average_power":2520.5556666667,
+    "errors":""
+  }
+]
